@@ -13,8 +13,8 @@ Abrir http://localhost:8000
 Modo observador (muestra número de pantalla y recorrido): `/?dev=1`
 
 ## Datos de prueba (ficticios)
-- Cédula: `0900000000`
-- Solicitud: `SOL-0014`
+- Cédula: `0998877665`
+- Solicitud: `SOL-0065`
 
 ## Registro del recorrido
 Cada pulsación se guarda en `recorrido.csv` (sesión anónima, pantalla de origen,
