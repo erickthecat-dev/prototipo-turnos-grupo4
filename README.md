@@ -21,7 +21,11 @@ Cada pulsación se guarda en `recorrido.csv` (sesión anónima, pantalla de orig
 botón, pantalla de destino). En el hosting gratuito este archivo se borra al reiniciar.
 
 ## Integrantes
-- (nombres del equipo)
+- EDISON CAMILO CRUZ PERALTA.
+- ERICK ALEXANDER FLORES CABANILLA.
+- ALEJANDRO JESUS FUENMAYOR GONZALEZ.
+- DAYANA MARITZA GUERRERO VILLACIS.
+- SOLANGE TOLEDO BAPAEVA.
 
 ## Uso de IA
 Si se usó IA, el registro de prompts y su verificación se adjuntan por separado.
