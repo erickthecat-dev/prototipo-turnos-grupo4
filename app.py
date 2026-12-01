@@ -149,7 +149,7 @@ def render(n, dev=False, trail=None):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Turnos municipales · Prototipo Grupo 4</title><style>{CSS}</style></head><body>
 <div class="meta">Prototipo navegable · Grupo 4 · Servicio municipal de turnos</div>
-<div class="phone"><div class="status"><span>9:41</span><span>●●●</span></div>
+<div class="phone"><div class="status"><span>6:00 AM</span><span>●●●</span></div>
 <div class="bar">Turnos municipales</div>
 <div class="body"><div class="tag">{s["tag"]}</div>{icon}<h1>{s["title"]}</h1>
 <p>{s["text"]}</p>{form}<div class="btns">{"".join(btns)}</div></div></div>{devbox}</body></html>"""

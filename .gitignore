@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+recorrido.csv
+.DS_Store
