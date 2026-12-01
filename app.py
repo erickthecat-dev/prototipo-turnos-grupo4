@@ -34,7 +34,7 @@ from urllib.parse import parse_qs, urlparse
 LOG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "recorrido.csv")
 
 # Datos ficticios para la pantalla de consulta (pantalla 13)
-SOLICITUD_VALIDA = "SOL-0014"
+SOLICITUD_VALIDA = "SOL-0065"
 
 # ---------------------------------------------------------------------------
 # Pantallas. Cada botón: (texto, pantalla destino, estilo)
@@ -138,7 +138,7 @@ def render(n, dev=False, trail=None):
         form = f"""<form method="get" action="/consultar">
           <label>Cédula</label><input name="cedula" inputmode="numeric" autocomplete="off">
           <label>Número de solicitud</label><input name="solicitud" autocomplete="off">
-          <p class="hint">Datos ficticios de prueba: cédula 0900000000 y solicitud {SOLICITUD_VALIDA}</p>
+          <p class="hint">Datos ficticios de prueba: cédula 0998877665 y solicitud {SOLICITUD_VALIDA}</p>
           {'<input type="hidden" name="dev" value="1">' if dev else ''}
           <button class="btn primary" type="submit">Consultar</button></form>"""
     devbox = ""
