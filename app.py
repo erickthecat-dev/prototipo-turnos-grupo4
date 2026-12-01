@@ -53,7 +53,7 @@ SCREENS = {
             text="Agencia del centro, martes 9:00. Al confirmar recibirás un código para presentar el día del trámite.",
             buttons=[("Confirmar", 4, "primary"), ("Cambiar horario", 2, "secondary")]),
     4: dict(tag="TURNO RESERVADO", title="Tu código de turno", icon="✓", kind="ok",
-            text="<b>TURNO-0014</b>. Presenta este código el día del trámite.",
+            text="<b>SOL-0065</b>. Presenta este código el día del trámite.",
             buttons=[("Volver al inicio", 1, "primary")]),
     5: dict(tag="HORARIO", title="Elige tu horario", icon="",
             text="Selecciona un horario disponible para la agencia del centro.",
